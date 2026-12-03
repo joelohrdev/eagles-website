@@ -29,7 +29,7 @@ const classes = computed(() => {
         case 'open':
             return 'bg-sky text-navy hover:bg-sky';
         case 'upcoming':
-            return 'bg-accent text-navy hover:bg-accent';
+            return 'bg-accent text-accent-foreground hover:bg-accent';
         default:
             return 'bg-secondary text-muted-foreground hover:bg-secondary';
     }

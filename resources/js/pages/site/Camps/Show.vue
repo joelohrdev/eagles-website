@@ -159,7 +159,7 @@ const registrationNote = computed(() => {
         <div class="space-y-8 lg:col-span-2">
             <div
                 v-if="registered"
-                class="flex items-start gap-3 rounded-lg border border-sky/40 bg-accent p-5 text-navy"
+                class="flex items-start gap-3 rounded-lg border border-sky/40 bg-accent p-5 text-accent-foreground"
                 role="status"
             >
                 <CheckCircle2 class="mt-0.5 size-6 shrink-0 text-sky-dark" />

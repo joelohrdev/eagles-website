@@ -78,7 +78,7 @@ const registrationCopy = computed(() => {
     <section class="container-site py-12 md:py-16">
         <div
             v-if="registered"
-            class="mb-10 flex items-start gap-3 rounded-lg border border-sky bg-accent p-5 text-navy"
+            class="mb-10 flex items-start gap-3 rounded-lg border border-sky bg-accent p-5 text-accent-foreground"
             role="status"
         >
             <CheckCircle2 class="mt-0.5 size-6 shrink-0 text-sky-dark" />

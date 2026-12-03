@@ -119,7 +119,7 @@ function fullSessionLabel(dayCount: number): string {
 
         <p
             v-if="camp.bundle_price !== null"
-            class="rounded-lg border border-sky/40 bg-accent p-4 text-sm text-navy"
+            class="rounded-lg border border-sky/40 bg-accent p-4 text-sm text-accent-foreground"
         >
             Book every session for
             <strong>{{ money(camp.bundle_price) }}</strong

@@ -96,7 +96,7 @@ function dateRange(camp: CampSummary): string {
                             }}</Link>
                         </h2>
                         <span
-                            class="shrink-0 rounded-md bg-accent px-2 py-1 text-sm font-semibold text-navy"
+                            class="shrink-0 rounded-md bg-accent px-2 py-1 text-sm font-semibold text-accent-foreground"
                         >
                             {{
                                 camp.is_free
