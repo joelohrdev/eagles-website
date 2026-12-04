@@ -314,7 +314,7 @@ const rosterUrl = () => roster(props.camp.slug, { query: filterQuery() }).url;
                                 </p>
                                 <p
                                     v-if="registration.medical_notes"
-                                    class="mt-1 max-w-xs text-xs text-muted-foreground"
+                                    class="mt-1 w-64 text-xs wrap-break-word whitespace-normal text-muted-foreground"
                                 >
                                     <span class="font-medium">Medical:</span>
                                     {{ registration.medical_notes }}
